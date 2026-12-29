@@ -77,7 +77,7 @@ The board and the dashboard now show only the deals a person may view.
 
 - [Import and export](/mautic-crm/docs/data/import-and-export/) of deals as CSV files, with a preview before anything is saved.
 - [Move from HubSpot](/mautic-crm/docs/data/hubspot/): deals, people, tasks and notes, step by step.
-- [Ask Claude](/mautic-crm/docs/integrations/ask-claude/): questions about your deals in plain language. It is off at first.
+- [MCP server](/mautic-crm/docs/integrations/mcp-server/): connect an AI assistant and ask about your deals in plain language. It is off at first.
 
 ### Changes to know about
 

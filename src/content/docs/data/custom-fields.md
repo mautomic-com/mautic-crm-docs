@@ -50,7 +50,7 @@ You need the permission for the CRM settings.
 | [Import](/mautic-crm/docs/data/import-and-export/) | Fill them from a file. A column with the same name as the label is matched by itself. |
 | [Export](/mautic-crm/docs/data/import-and-export/) | Take them as columns. |
 | [REST API](/mautic-crm/docs/integrations/rest-api/) | Read and change them by their alias. |
-| [Ask Claude](/mautic-crm/docs/integrations/ask-claude/) | An assistant sees them when it reads a deal. |
+| [MCP server](/mautic-crm/docs/integrations/mcp-server/) | An assistant sees them when it reads a deal. |
 
 They don't work on the board, in the search, in filters of segments or in campaigns.
 

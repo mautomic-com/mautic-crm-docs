@@ -90,7 +90,7 @@ The CRM sends no statistics and has no scripts from other servers. Data goes out
 | Somebody exports deals | The CSV file is saved on their computer. |
 
 Assistants are off at first. They don't get email addresses and phone numbers of contacts, unless somebody wrote them in a text, and
-they don't get messages from the inbox. See [Ask Claude](/mautic-crm/docs/integrations/ask-claude/).
+they don't get messages from the inbox. See [MCP server](/mautic-crm/docs/integrations/mcp-server/).
 
 ## Good to know
 

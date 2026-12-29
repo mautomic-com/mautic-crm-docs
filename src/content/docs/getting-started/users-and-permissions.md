@@ -105,7 +105,7 @@ Contacts from forms usually have no owner. A person with only **View Own** doesn
 - A shared task queue can be used by everybody who may view tasks.
 - Without the permission for goals, people still see goals: with **View Others** those of everybody, otherwise only their own.
 - **Publish Own** looks at who created the record, not at its owner. This is how Mautic checks it.
-- Keys for [Claude](/mautic-crm/docs/integrations/ask-claude/) have no permission of their own. When assistants are allowed, everybody who
+- Keys for the [MCP server](/mautic-crm/docs/integrations/mcp-server/) have no permission of their own. When assistants are allowed, everybody who
   uses the CRM can make a key, and it shows only what this person may see.
 - Tasks and notes are imported in **CRM Settings > Move from HubSpot**. This needs **Edit** for the CRM settings and **Create** for tasks
   and notes.

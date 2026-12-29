@@ -53,7 +53,7 @@ export default defineConfig({
 				},
 				{
 					label: 'Integrations',
-					items: ['integrations/rest-api', 'integrations/ask-claude'],
+					items: ['integrations/rest-api', 'integrations/mcp-server'],
 				},
 				{
 					label: 'Administration',

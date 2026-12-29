@@ -68,7 +68,7 @@ In **CRM Settings > General** you find:
 
 - **Allowed file types** and **Largest file (MB)**: what can be attached to a deal. The server has its own limit, which is shown below
   the field. If it is too low, ask the person who takes care of your server.
-- **Allow assistants to read the CRM**: off at first. Read [Ask Claude](/mautic-crm/docs/integrations/ask-claude/) before you turn
+- **Allow assistants to read the CRM**: off at first. Read [MCP server](/mautic-crm/docs/integrations/mcp-server/) before you turn
   it on.
 
 If your deals need information that has no field, such as a contract number, add it in **Deal Fields**. See

@@ -152,4 +152,4 @@ If you may view only your own deals, you see only your own goal.
 - [Pipelines and deals](/mautic-crm/docs/everyday-work/pipelines-and-deals/)
 - [Where deals come from](/mautic-crm/docs/marketing/deal-sources/)
 - [Import and export](/mautic-crm/docs/data/import-and-export/)
-- [Ask Claude](/mautic-crm/docs/integrations/ask-claude/)
+- [MCP server](/mautic-crm/docs/integrations/mcp-server/)

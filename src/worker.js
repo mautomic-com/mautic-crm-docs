@@ -1,12 +1,23 @@
 // Astro writes the pages to the root of dist/, while visitors ask for them under this path.
 const BASE = '/mautic-crm/docs';
 
+// Pages that have a new address
+const MOVED = {
+	'/integrations/ask-claude/': '/integrations/mcp-server/',
+};
+
 export default {
 	async fetch(request, env) {
 		const url = new URL(request.url);
 
 		if (url.pathname === '/' || url.pathname === BASE) {
 			url.pathname = `${BASE}/`;
+			return Response.redirect(url.toString(), 301);
+		}
+
+		const moved = MOVED[url.pathname.slice(BASE.length).replace(/\/?$/, '/')];
+		if (moved && url.pathname.startsWith(`${BASE}/`)) {
+			url.pathname = BASE + moved;
 			return Response.redirect(url.toString(), 301);
 		}
 

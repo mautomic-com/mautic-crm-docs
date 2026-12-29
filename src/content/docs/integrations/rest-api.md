@@ -15,8 +15,8 @@ It is the same as for the rest of Mautic's API.
 3. Create a separate Mautic user for your program, with a role that has only the permissions it needs.
 
 How to sign in with each of them is in the
-[developer documentation of Mautic](https://devdocs.mautic.org/en/latest/rest_api/authentication.html). A key from
-[Ask Claude](/mautic-crm/docs/integrations/ask-claude/) doesn't work here.
+[developer documentation of Mautic](https://devdocs.mautic.org/en/latest/rest_api/authentication.html). A key for the
+[MCP server](/mautic-crm/docs/integrations/mcp-server/) doesn't work here.
 
 The examples use basic authentication and these two variables:
 
@@ -273,4 +273,4 @@ The body says what is wrong:
 
 - [Custom fields](/mautic-crm/docs/data/custom-fields/)
 - [Users and permissions](/mautic-crm/docs/getting-started/users-and-permissions/)
-- [Ask Claude](/mautic-crm/docs/integrations/ask-claude/)
+- [MCP server](/mautic-crm/docs/integrations/mcp-server/)
