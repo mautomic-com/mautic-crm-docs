@@ -100,7 +100,7 @@ The page of the import says how large the file can be. This limit comes from you
 
 ## Export deals
 
-You need the permission **Enable** under **Export access**. Administrators have it.
+You need the permission **Enable** under **Export of deals - User has access to**. Administrators have it.
 
 1. Open **CRM > Deals**. Set the filters or open a saved view, if you want only some deals.
 2. Click **Export**.
@@ -133,8 +133,9 @@ An import can't be undone. Before you change many deals, keep the exported file 
   [source](/mautic-crm/docs/marketing/deal-sources/) comes only from the file.
 - When you move a deal to another pipeline in the file, give its stage, too. Otherwise the row is an error.
 - You can change only deals you may edit. Other rows are skipped with the reason.
-- Files that weren't imported and files with skipped rows are deleted after 30 days. The deletion happens when somebody uploads the next
-  file.
+- Files that weren't imported and files with skipped rows are deleted after 30 days, by the cron job `mautomic:import` or when somebody
+  uploads the next file.
+- A new deal without a value in a **Required** custom field is imported, with a warning in the preview.
 - In an export, a text that looks like a formula gets an apostrophe at the beginning, so that Excel doesn't run it. The import removes it.
 
 ## Related pages

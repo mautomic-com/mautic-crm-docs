@@ -143,9 +143,7 @@ If you may view only your own deals, you see only your own goal.
 
 ## Good to know
 
-- If a sum here is different from the total of a column on the board, check currencies first. The board adds all of them together.
 - When the number of deals differs from the deal list, look for inactive deals and deals in other currencies.
-- When you change the pipeline or the currency, the goals go back to **This month**.
 - For deals closed in old versions of the plugin, which didn't save the date yet, it is the date of the last change of stage, or of the
   last change of the deal.
 

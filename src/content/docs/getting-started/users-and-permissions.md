@@ -26,8 +26,8 @@ Most permissions come in pairs, such as **View Own** and **View Others**. "Own" 
 If you assign your deal to a colleague, it becomes theirs. Without **View Others** you don't see it any more.
 
 :::caution
-Deals created by a [campaign](/mautic-crm/docs/marketing/campaigns/) have no owner and belong to nobody. Only people with **View Others**
-see them, until somebody sets the owner.
+A deal created by a [campaign](/mautic-crm/docs/marketing/campaigns/) can be without an owner, for example when its contact has none. Only
+people with **View Others** see it, until somebody sets the owner.
 :::
 
 ## What each permission opens
@@ -55,7 +55,7 @@ A person without **View Others** sees numbers only of their own deals on the das
 | | **Create**, **Edit**, **Delete** | Adding, changing and deleting pipelines with their stages. |
 | **CRM settings - User has access to** | **Edit** | **CRM Settings** in the menu under the gear, with **General**. Without it the other settings aren't in the menu either. |
 | | **Create**, **Delete** | Adding and deleting mailboxes, deal fields and lost reasons. |
-| **Export access** | **Enable** | The button **Export** on the list of deals. The file has only deals which the person may view. |
+| **Export of deals - User has access to** | **Enable** | The button **Export** on the list of deals. The file has only deals which the person may view. |
 | **Setting sales goals - User has access to** | **Enable** | Setting goals of all people on the dashboard. |
 | **Shared inbox - User has access to** | **Enable** | **CRM > Inbox** with all messages of all connected mailboxes. |
 
@@ -84,7 +84,7 @@ Sees the work of the whole team, sets goals and takes care of the pipelines.
 | **Notes - User has access to** | **View Own**, **View Others**, **Edit Own**, **Create**, **Delete Own** |
 | **Pipelines - User has access to** | **View**, **Edit**, **Create** |
 | **CRM settings - User has access to** | **View**, **Edit**, **Create** |
-| **Export access** | **Enable** |
+| **Export of deals - User has access to** | **Enable** |
 | **Setting sales goals - User has access to** | **Enable** |
 | **Shared inbox - User has access to** | **Enable** |
 
@@ -99,7 +99,7 @@ Contacts from forms usually have no owner. A person with only **View Own** doesn
 
 ## Good to know
 
-- The menu **CRM** appears only for people who may view deals or pipelines, or use the inbox. Permissions for tasks alone aren't enough.
+- The menu **CRM** appears for people who may view deals, pipelines or tasks, or use the inbox.
 - Mautic ticks what a permission needs by itself. For example, **Edit Others** also gives **View Others**.
 - An email linked to a deal is visible to everybody who may open this deal, also without access to the inbox.
 - A shared task queue can be used by everybody who may view tasks.

@@ -1,9 +1,9 @@
 ---
 title: Versions
-description: How versions of Mautomic CRM work, what is new in 1.0.12-beta, and what to do before and after you update to it.
+description: How versions of Mautomic CRM work, what is new in 1.0.13-beta and 1.0.12-beta, and what to do before and after you update to it.
 ---
 
-This documentation describes version **1.0.12-beta**, published on December 29, 2026. Here you find what it brings and what to prepare
+This documentation describes version **1.0.13-beta**, published on December 29, 2026. Here you find what it brings and what to prepare
 before the update.
 
 ## How versions work
@@ -13,6 +13,22 @@ before the update.
   [Installation and updates](/mautic-crm/docs/getting-started/installation/).
 - An update can change the tables in the database. To go back to an older version, you need a backup from before the update.
 - Versions 1.0.5 to 1.0.11 were never published. The version before 1.0.12-beta is 1.0.4-beta.
+
+## What is new in 1.0.13-beta
+
+This version corrects mistakes found in 1.0.12-beta. The tables in the database don't change.
+
+- The campaign action [Create deal](/mautic-crm/docs/marketing/campaigns/) has the field **Owner**, and the new owner gets a notification.
+  Campaigns you already have create deals without an owner until you choose one.
+- [Custom fields](/mautic-crm/docs/data/custom-fields/): saving a deal doesn't erase values that are no longer on the list, and
+  **Required** fields are really required, also for new deals sent through the [REST API](/mautic-crm/docs/integrations/rest-api/).
+- The board has a separate total for each currency.
+- `is:mine` in the search finds the deals and tasks you are the owner of.
+- People with permissions only for tasks see the menu **CRM**.
+- Deleting a deal or a contact deletes its notes that no page would show any more. See
+  [Files, backups and privacy](/mautic-crm/docs/administration/files-backups-privacy/).
+
+If you update from 1.0.4-beta, do also what the next section says.
 
 ## Update to 1.0.12-beta
 
@@ -24,8 +40,8 @@ Before the update:
 Then [update the plugin](/mautic-crm/docs/getting-started/installation/) and do the rest:
 
 1. **Permissions.** Roles other than administrators don't have the new ones. Give them to the people who need them:
-   **CRM settings - User has access to**, **Export access**, **Setting sales goals - User has access to** and
-   **Shared inbox - User has access to**. Without the first one they can't change deal fields any more. See
+   **CRM settings - User has access to**, **Export of deals - User has access to** (**Export access** in 1.0.12-beta),
+   **Setting sales goals - User has access to** and **Shared inbox - User has access to**. Without the first one they can't change deal fields any more. See
    [Users and permissions](/mautic-crm/docs/getting-started/users-and-permissions/).
 2. **Cron jobs.** Reminders, the inbox and long imports need them. See [Cron jobs](/mautic-crm/docs/getting-started/cron-jobs/).
 3. **Backups.** Add the folder `var/mautomic_crm/files`. See

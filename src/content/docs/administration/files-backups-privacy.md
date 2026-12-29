@@ -53,8 +53,8 @@ A deleted record can't be brought back, except from a backup.
 
 | You delete | Deleted with it | What stays |
 |---|---|---|
-| A deal | Its files, values of custom fields, history of stages and links to people | Contacts and the company. Tasks, notes and conversations stay without the deal. |
-| A contact | Links to deals | Deals, tasks, notes and conversations, without the contact |
+| A deal | Its files, values of custom fields, history of stages, links to people, and notes that aren't about a contact | Contacts and the company. Tasks, conversations and notes about a contact stay without the deal. |
+| A contact | Links to deals, and notes that aren't on a deal | Deals, tasks, conversations and notes on deals, without the contact |
 | A company | Nothing in the CRM | Its deals, without the company |
 | A mailbox in the CRM | All its conversations and messages in the CRM | Everything in the mailbox itself |
 | A pipeline without deals | Its stages | |
@@ -97,9 +97,9 @@ they don't get messages from the inbox. See [Ask Claude](/mautic-crm/docs/integr
 - Everybody with access to the shared inbox reads all messages of all connected mailboxes. Don't connect a private one.
 - A file on a deal can be downloaded only by people who may view this deal. There is no public link.
 - The CSV file of an import is deleted when the import ends. Files with skipped rows, and imports that nobody started, are deleted after
-  30 days, but only when somebody uploads the next file.
-- A note of a deleted deal which has no contact isn't shown on any page any more, but it stays in the database. Delete such notes before
-  you delete the deal.
+  30 days, by the [cron job](/mautic-crm/docs/getting-started/cron-jobs/) `mautomic:import` or when somebody uploads the next file.
+- Versions before 1.0.13-beta left some notes of deleted deals and contacts in the database, where no page shows them. The command
+  `mautomic:notes:delete-lost` says how many there are and deletes them when you confirm. They can't be restored.
 
 ## Related pages
 

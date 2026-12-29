@@ -67,13 +67,12 @@ If you want to keep the values outside Mautic, [export the deals](/mautic-crm/do
 
 ## Good to know
 
-- **Required** only marks the field. The CRM doesn't stop you from saving a deal without it, and neither do the import, the API and
-  campaigns. Agree with your team that the field has to be filled in.
-- On the page of a deal a **Yes/No** field shows 1 for yes and 0 for no. The export has the words.
-- When you rename an option of a **Select** field, deals keep the old text on their page. In the form the field is then empty, and saving
-  the deal removes the old text. So change these deals with an export and an import right after you rename the option.
-- Choose the type carefully at the start. When you change it later, values that don't fit the new type are empty in the form, and saving the
-  deal then removes them.
+- A deal can't be saved in the form without a value in a **Required** field, and the API needs it for a new deal. Deals that don't have it
+  yet can still be moved on the board. Campaigns create deals without it, and an import only warns about it.
+- When you rename or remove an option of a **Select** field, deals keep the old text. The form shows it with the words "no longer on the
+  list" until somebody chooses another option. To change many deals at once, use an export and an import.
+- Choose the type carefully at the start. When you change it later, a value that doesn't fit the new type stays on the deal, and the form
+  shows it below the empty field until somebody enters a new one.
 - Don't change the alias when another program uses it through the API.
 
 ## Related pages

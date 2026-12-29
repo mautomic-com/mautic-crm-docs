@@ -103,13 +103,11 @@ copy them to a note first.
 
 ## Good to know
 
-- **The total of a column adds up all currencies.** If a stage has deals in EUR and USD, its total is one number without a currency, and
-  you shouldn't rely on it. The amount on each card is right. The dashboard never mixes currencies.
+- When a column has deals in several currencies, each currency has its own total.
 - The board shows only active deals. The deal list also shows deals that somebody switched off in the form of the deal or with
   the switch by the name.
 - A saved view keeps the filters, not the text in the search field. Opening a tab clears the search.
-- **Only mine** and **Me** mean deals where you are the **Owner**. The search command `is:mine` is different: it finds deals that you
-  added, also when somebody else owns them.
+- **Only mine**, **Me** and the search command `is:mine` mean deals where you are the **Owner**.
 - Days count from midnight to midnight in the time zone of your Mautic account. For imported deals they start on the day of the import.
 - A deal closed by a [campaign](/mautic-crm/docs/marketing/campaigns/) or through the [REST API](/mautic-crm/docs/integrations/rest-api/)
   may have no lost reason. It counts as **No reason given**.

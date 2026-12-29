@@ -263,10 +263,10 @@ The body says what is wrong:
 ## Good to know
 
 - Fields with a wrong name are ignored without an error. If a value isn't saved, check the spelling first.
-- A deal created without `currency` has none, even if your team always uses the same one. Always send it with an amount.
+- A deal created without `currency` gets the one that most of your deals have. To create a deal without a currency, send an empty value.
 - `owner` can be changed, but not cleared.
 - A lost deal is accepted without a reason, while the screen asks for it.
-- A **Required** custom field isn't checked.
+- A new deal needs a value in every **Required** custom field. When you change a deal, only the fields you send are checked.
 - Only the primary contact is in the API. Other people on a deal, its files and the history of stages aren't.
 
 ## Related pages

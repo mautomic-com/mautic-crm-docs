@@ -13,7 +13,7 @@ Some steps need access to the server. If you don't have it, send the section to 
 |---|---|
 | Mautic doesn't know the plugin yet. `mautic:plugins:reload` said `0 new plugins were installed`. | Clear the cache, then run the command again. Both commands are below. |
 | The files are in a wrong folder. | The file `MautomicCrmBundle.php` must be directly in `plugins/MautomicCrmBundle/`. Check it, then run both commands. |
-| Your role has no permission. Administrators see the menu, you don't. | Ask an administrator for [permissions](/mautic-crm/docs/getting-started/users-and-permissions/). The menu needs the permission to view deals or pipelines, or the shared inbox. Permissions for tasks alone aren't enough. |
+| Your role has no permission. Administrators see the menu, you don't. | Ask an administrator for [permissions](/mautic-crm/docs/getting-started/users-and-permissions/). The menu needs the permission to view deals, pipelines or tasks, or the shared inbox. |
 
 ```bash
 php bin/console cache:clear
@@ -43,7 +43,7 @@ notices the new version.
 | Cause | What to do |
 |---|---|
 | The deal belongs to somebody else, and the person may see only their own. | Change **Owner** of the deal, or give the role **View Others**. |
-| The deal has no owner. A campaign created it. | Somebody with **View Others** sets the owner. |
+| The deal has no owner. A campaign created it. | Somebody with **View Others** sets the owner. For the next deals choose **Owner** in the action **Create deal** of the campaign. |
 | A filter, a search or a saved view hides it. | Clear them on the list of deals. |
 | The deal is switched off, so the board doesn't show it. | Find it on the list of deals and switch it on. |
 | The board shows another pipeline. | Choose the right one in **Switch Pipeline**. |
@@ -116,7 +116,7 @@ There is no button **Import** when you have no permission to create deals. More 
 
 ## A campaign doesn't create a deal
 
-1. Check whether the deal exists but isn't visible. Such a deal has no owner, so only people with **View Others** see it.
+1. Check whether the deal exists but isn't visible. A deal without an owner is seen only by people with **View Others**.
 2. Check that the campaign is switched on and that the contact is in it.
 3. Check the three cron jobs of Mautic for segments and campaigns. See [Cron jobs](/mautic-crm/docs/getting-started/cron-jobs/).
 4. Open the action **Create deal** in the campaign. Its pipeline must still exist and have at least one stage.

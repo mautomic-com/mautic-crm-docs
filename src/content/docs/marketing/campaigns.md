@@ -48,15 +48,21 @@ In the campaign builder you find three actions and one decision of the CRM.
 | **Deal Name** | Required. It can have contact fields, see below. |
 | **Description** | Optional text. Contact fields don't work here. |
 | **Amount** | Optional. |
-| **Currency** | Optional, three letters, such as EUR. When it is empty, the deal has no currency. |
+| **Currency** | Optional, three letters, such as EUR. When it is empty, the deal gets the currency that most of your deals have. |
+| **Owner** | **Owner of the contact** by default. You can also choose a user or **Nobody**. |
 | **Pipeline** | Required. |
 | **Stage** | Optional. **-- First stage of pipeline --** is the default. If you choose a stage of another pipeline, the deal starts at the first stage of the pipeline you chose. |
 
 Contact fields in the name are written as `{contactfield=firstname}`. You can use the alias of every contact field, for example
 `{contactfield=lastname}`, `{contactfield=company}` or `{contactfield=email}`. If the contact has no value there, nothing is put in.
 
-The new deal has no owner, no company and no close date. Its [source](/mautic-crm/docs/marketing/deal-sources/) is the name of the
-campaign. People who may see only their own deals don't see it until somebody sets the owner.
+The new owner gets a notification in Mautic, one for all deals of the same run. If the contact has no owner, the deal has none either, and
+people who may see only their own deals don't see it. The deal has no company and no close date, and its
+[source](/mautic-crm/docs/marketing/deal-sources/) is the name of the campaign.
+
+:::note
+Campaigns made before version 1.0.13-beta keep creating deals without an owner. To change it, open the action and choose **Owner**.
+:::
 
 ### Create task
 
@@ -109,7 +115,7 @@ Proposal, and find out what is missing when it doesn't get there within 7 days.
 
 ![Campaign that creates a deal, checks if it moved to Proposal and creates one of two tasks](../../../assets/screens/campaign-builder.png)
 
-1. Set the owner of the contacts in the segment. The new deals have no owner, so the tasks go to the owner of the contact.
+1. Set the owner of the contacts in the segment. They become the owners of the new deals and get the tasks.
 2. Create the campaign **Webinar follow-up** with the segment **Webinar guests** as its contact source.
 3. Add the action **Create deal**. As **Deal Name** enter `{contactfield=company} website`, and choose the pipeline and its first stage.
 4. Below it add the decision **Deal stage changed** and choose the stage Proposal in **Moved to**.

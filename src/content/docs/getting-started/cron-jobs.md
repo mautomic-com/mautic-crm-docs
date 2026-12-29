@@ -14,7 +14,7 @@ The first three belong to the CRM. The last three belong to Mautic, and you prob
 |---|---|---|---|
 | `mautomic:tasks:send-reminders` | Sends reminders of tasks, in Mautic and by email. | Every 5 minutes or more often | Nobody gets any reminder. |
 | `mautomic:mailboxes:sync` | Brings new messages from the connected mailboxes to the inbox. | Every 5 minutes | New messages come only while somebody has the inbox open. |
-| `mautomic:import` | Finishes imports whose page was closed. | Every 5 minutes | An import waits until the person who started it opens its page again. |
+| `mautomic:import` | Finishes imports whose page was closed, and deletes uploaded files after 30 days. | Every 5 minutes | An import waits until the person who started it opens its page again. |
 | `mautic:segments:update` | Adds contacts to segments and removes them. | Every 5 minutes | Segments don't change, also those with filters of deals. |
 | `mautic:campaigns:rebuild` | Adds contacts from segments to campaigns. | Every 5 minutes | Nobody new enters a campaign through a segment. |
 | `mautic:campaigns:trigger` | Runs the actions of campaigns. | Every 5 minutes | Campaigns don't create deals or tasks and don't move deals. |
