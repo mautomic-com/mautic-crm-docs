@@ -1,5 +1,6 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
+	"account_id": "f1be21e4d3549cc744b8381c380eb0af",
 	"name": "mautic-crm-docs",
 	"main": "src/worker.js",
 	"compatibility_date": "2026-12-01",
