@@ -1,0 +1,16 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "mautic-crm-docs",
+	"main": "src/worker.js",
+	"compatibility_date": "2026-12-01",
+	"routes": [
+		{ "pattern": "www.mautomic.com/mautic-crm/docs", "zone_name": "mautomic.com" },
+		{ "pattern": "www.mautomic.com/mautic-crm/docs/*", "zone_name": "mautomic.com" }
+	],
+	"assets": {
+		"directory": "dist",
+		"binding": "ASSETS",
+		"run_worker_first": true,
+		"not_found_handling": "404-page"
+	}
+}

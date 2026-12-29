@@ -1,0 +1,25 @@
+{
+  "name": "mautic-crm-docs",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "check": "astro build && node scripts/check.mjs",
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run check && wrangler deploy"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.4",
+    "sharp": "^0.35.6",
+    "starlight-image-zoom": "^0.16.3"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

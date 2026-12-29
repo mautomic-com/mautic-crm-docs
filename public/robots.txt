@@ -1,0 +1,3 @@
+# Only for the address of the worker itself. Search engines read www.mautomic.com/robots.txt.
+User-agent: *
+Disallow: /

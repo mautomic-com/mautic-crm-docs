@@ -1,0 +1,32 @@
+---
+import Default from '@astrojs/starlight/components/Footer.astro';
+import { VERSION } from '../version.mjs';
+---
+
+<Default><slot /></Default>
+<div class="about">
+	<p>
+		This page describes version {VERSION} of the plugin. Mautomic CRM is free and Open Source, made by <a
+			href="https://www.mautomic.com/">Mautomic</a>, and not an official product of the Mautic project.
+	</p>
+	<p>
+		Something is wrong or missing? <a href="https://github.com/mautomic-com/mautic-crm-bundle/issues">Tell us on GitHub</a>. Need help
+		with your installation? <a href="https://www.mautomic.com/contact/">Talk to us</a>.
+	</p>
+</div>
+
+<style>
+	.about {
+		margin-top: 2rem;
+		padding-top: 1.5rem;
+		border-top: 1px solid var(--sl-color-hairline);
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+	}
+	p + p {
+		margin-top: 0.5rem;
+	}
+	a {
+		color: var(--sl-color-text-accent);
+	}
+</style>
