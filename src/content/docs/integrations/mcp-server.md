@@ -26,8 +26,7 @@ Before you do it, read [what is sent and who sees it](#what-is-sent-and-who-sees
 
 Each person connects with their own key. Anyone who may see deals, tasks or notes can create one.
 
-1. Open **CRM > Dashboard** and click **Ask Claude**. The button has this name in version 1.0.13-beta, but the key works with every
-   assistant.
+1. Open **CRM > Dashboard** and click **MCP server**. The key works with every assistant that supports MCP.
 2. Enter the **Name of the key**, for example the device you use it on.
 3. In **Works for** choose 30, 90 or 365 days.
 4. Click **Create a key**.
@@ -103,7 +102,7 @@ You don't have to know these names. The assistant chooses the tool that fits you
 
 ## Turn it off
 
-- **One key:** open **CRM > Dashboard > Ask Claude** and delete it in the list **Keys**. It stops working at once. The list shows when each
+- **One key:** open **CRM > Dashboard > MCP server** and delete it in the list **Keys**. It stops working at once. The list shows when each
   key was last used and until when it works.
 - **All keys:** turn off **Allow assistants to read the CRM** in the settings and save. All keys stop at once. They aren't deleted, so they
   work again when you turn it on, if they haven't expired.

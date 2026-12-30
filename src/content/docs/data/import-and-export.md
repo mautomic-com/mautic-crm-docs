@@ -17,7 +17,7 @@ You need the permission to create deals. The file must be CSV, a table saved as 
 3. Check the preview.
 4. Click **Import** with the number of deals.
 
-![Preview of an import: 4 new deals, 2 errors, a stage and a user to match, and the list of columns](../../../assets/screens/import-preview.png)
+![Preview of an import: 4 new deals, 2 errors, a stage and a user to match, options for the whole file, and the list of columns](../../../assets/screens/import-preview.png)
 
 ### Check the preview
 
@@ -29,10 +29,11 @@ been saved yet.
 | **Match stages** | Stages from the file that don't exist in Mautic. Choose where their deals go, or leave **Leave these rows out**. |
 | **Match users** | Owners from the file who aren't users of Mautic. Choose a user or **Nobody**. When you leave **Not matched**, their deals have no owner. |
 | **Rows with errors** | The number of the row and the reason. The numbers are the same as in your spreadsheet. |
-| **Columns** | What each column is. Change the choice under **In Mautic**, or choose **Leave out**. |
+| **Columns** | What each column is. Change the choice under **In Mautic**, or choose **Leave out**. Columns that are left out are folded below. |
 | **Pipeline for deals without one** | Used when the file has no pipeline. |
 | **Currency for deals without one** | Used when the file has no currency. |
 | **03/04/2027 is** | Whether such a date is in April or in March. Dates like 2027-04-03 are clear without it. |
+| **Times in the file are in** | The time zone of the times in the file. Yours is suggested. |
 
 After a change click **Update preview**. The import starts only from a current preview.
 

@@ -10,13 +10,14 @@ HubSpot, so it needs no access to your HubSpot account.
 
 | Moves | Doesn't move |
 |---|---|
-| Deals with stage, amount, dates, owner, company and people | Emails |
+| Deals with stage, amount, dates, owner, company and people | Emails, calls and meetings |
 | Custom properties of deals, if you add fields for them first | Attachments |
 | Tasks of these deals | Automations |
-| Notes of these deals | |
+| Notes of these deals and of contacts | People without an email address |
 
 People and companies from the file with deals are created when they aren't in Mautic yet, but only with their names and email addresses. To
-move contacts with all their fields, import them first in **Contacts > Import**. Then the deals find them by email address.
+move contacts with all their fields, import them first in **Contacts > Import**. Then the deals find them by email address. Tasks and
+notes only find contacts that are already in Mautic and don't create new ones.
 
 ## Before you start
 
@@ -42,17 +43,26 @@ Doing a step again updates what is already here and creates nothing twice.
 
 In HubSpot open **CRM > Deals**, choose the view with all deals and click **Export**. Choose CSV, all properties, and include the
 associated records. HubSpot sends a link by email, which is
-[valid for 30 days](https://knowledge.hubspot.com/import-and-export/export-records). A large export comes as a ZIP file. Unpack it first.
+[valid for 30 days](https://knowledge.hubspot.com/import-and-export/export-records). The file also waits in
+**Settings > Import & Export**. A large export comes as a ZIP file. Unpack it first.
 
 In Mautic click **Import a file** in step 1. Check the preview:
 
 - **Record ID** must be matched. Tasks and notes find their deals with it, and importing the file again updates the deals.
 - **Match stages** lists the stages that aren't in Mautic.
-- **Match users** lists the owners who aren't users of Mautic.
+- **Match users** lists the owners who aren't users of Mautic. HubSpot adds "(Deactivated User)" to the names of people who left. Choose
+  who gets their deals, or nobody. The choice is remembered for the next files.
+- Deals without a stage are counted above the options. They become open deals in the first stage of their pipeline, also when they were
+  closed long ago. If there are many, give them a stage in HubSpot first.
 - People come to a deal only if the file has their email address. Otherwise the preview lists the names that are left out.
 - Look at one date and one amount, and choose whether 03/04/2027 is in March or April.
+- **Times in the file are in** the time zone of your HubSpot account. The files don't say which one it is. Yours is suggested. Choose
+  another one if the account has a different one.
+- Only the columns that go to Mautic are shown. The others are in **columns are left out**, and you can match them there.
 
-A won or lost deal gets its close date from HubSpot as the day it was closed, so your charts per month are right.
+A won or lost deal gets its close date from HubSpot as the day it was closed, so your charts per month are right. Without a close
+date it is the day the deal came to its stage. **Date entered current stage** also tells how long an open deal has been waiting, so
+[stuck deals](/mautic-crm/docs/everyday-work/pipelines-and-deals/) are found right after the move.
 
 The preview is the same as in every import. All its parts are described in
 [Import and export](/mautic-crm/docs/data/import-and-export/).
@@ -65,23 +75,43 @@ deals were imported, import the file with deals again.
 ### 3. Tasks
 
 In HubSpot open **CRM > Tasks**, choose the view with all tasks and
-[export it](https://knowledge.hubspot.com/tasks/export-tasks) as CSV with the associated records. A task whose deal isn't in Mautic is
-skipped and listed in the report.
+[export it](https://knowledge.hubspot.com/tasks/export-tasks) as CSV with all properties and the associated records. Clear the filters
+first: the list starts with open tasks assigned to you, and the file has only what the list shows.
+
+A task whose deal isn't in Mautic is skipped and listed in the report. The preview names contacts that aren't in Mautic. Their tasks are
+imported without them.
 
 ### 4. Notes
 
-HubSpot has no export button for notes. Create a custom report about activities and export it as CSV with these columns:
+The menu of HubSpot has no list of notes, but the list exists. Open this address with the number of your account, which is in the address
+of every page in HubSpot:
+
+```
+https://app.hubspot.com/contacts/<account>/objects/0-46/views/all/list
+```
+
+Accounts in the EU use `app-eu1.hubspot.com`. Click **Export** and choose CSV, all properties, and the associated records. These columns
+are used:
 
 | Column | What for |
 |---|---|
 | Note body | The text. Formatting is removed. |
 | Activity date | The original date. |
-| Activity created by | The author. Without a Mautic user the name stays with the note. |
-| Record ID of the deal, or the deal name | Finds the deal. |
-| Record ID of the note, if the report offers it | Recognizes the note when you import again. |
+| Activity assigned to | The author, as on the timeline in HubSpot. Without a Mautic user the name stays with the note. |
+| Associated Deal IDs | Finds the deal. |
+| Associated Contact | Finds the contact. |
+| Record ID | Recognizes the note when you import again. |
 
-If your plan has no custom reports, somebody technical can get the same columns from the HubSpot API. A deal name is enough only when no
-other deal has the same name.
+A note without text, or with neither a deal nor a contact that is in Mautic, is skipped and listed in the report.
+
+## Import again
+
+Every step can be done again, for example with another time zone. The data from HubSpot then replaces what is in Mautic, also the days on
+which deals were created and closed, and nothing is created twice. An empty cell doesn't delete anything.
+
+:::caution
+If your team already works in Mautic, their changes to the same fields are lost. Import again before they start.
+:::
 
 ## Compare
 
@@ -92,7 +122,7 @@ reason. You can correct that file and import it.
 
 ## Good to know
 
-- Always import deals first. Tasks and notes without their deal are skipped.
+- Always import deals first. Tasks without their deal are skipped.
 - If your file has no ID of tasks or notes, they are recognized by their content. When the text has changed in the meantime, you get a new
   one next to the old one.
 - Imported deals don't start [campaigns](/mautic-crm/docs/marketing/campaigns/).

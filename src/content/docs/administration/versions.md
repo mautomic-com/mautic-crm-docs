@@ -1,9 +1,9 @@
 ---
 title: Versions
-description: How versions of Mautomic CRM work, what is new in 1.0.13-beta and 1.0.12-beta, and what to do before and after you update to it.
+description: How versions of Mautomic CRM work, what is new in 1.0.14-beta and before, and what to do before and after you update to it.
 ---
 
-This documentation describes version **1.0.13-beta**, published on December 29, 2026. Here you find what it brings and what to prepare
+This documentation describes version **1.0.14-beta**, published on December 30, 2026. Here you find what it brings and what to prepare
 before the update.
 
 ## How versions work
@@ -13,6 +13,21 @@ before the update.
   [Installation and updates](/mautic-crm/docs/getting-started/installation/).
 - An update can change the tables in the database. To go back to an older version, you need a backup from before the update.
 - Versions 1.0.5 to 1.0.11 were never published. The version before 1.0.12-beta is 1.0.4-beta.
+
+## What is new in 1.0.14-beta
+
+This version corrects the move from HubSpot, after a test with a real account. The tables in the database don't change.
+
+- [Move from HubSpot](/mautic-crm/docs/data/hubspot/): deals keep the day they came to their stage, closed deals without a close date
+  don't count as closed on the day of the import, and notes keep their whole text and line breaks.
+- The import asks in which time zone the times in the file are. The preview says how many deals have no stage and which contacts of tasks
+  and notes aren't in Mautic, and it folds the columns that are left out.
+- The [dashboard](/mautic-crm/docs/everyday-work/dashboard-and-goals/) opens with all pipelines chosen. In 1.0.12-beta and 1.0.13-beta it
+  could show an error.
+- The button **Ask Claude** is now called [MCP server](/mautic-crm/docs/integrations/mcp-server/). Your keys and the address stay the same.
+
+If you moved from HubSpot with an earlier version, [import the same files again](/mautic-crm/docs/data/hubspot/#import-again). This
+corrects the days and the notes.
 
 ## What is new in 1.0.13-beta
 
