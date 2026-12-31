@@ -8,7 +8,7 @@ new emails, long imports and campaigns. You set them up once, on the server or i
 
 ## All commands
 
-The first three belong to the CRM. The last three belong to Mautic, and you probably have them already.
+The first three belong to the CRM. The last four belong to Mautic, and you probably have them already.
 
 | Command | What it does | How often | Without it |
 |---|---|---|---|
@@ -18,6 +18,7 @@ The first three belong to the CRM. The last three belong to Mautic, and you prob
 | `mautic:segments:update` | Adds contacts to segments and removes them. | Every 5 minutes | Segments don't change, also those with filters of deals. |
 | `mautic:campaigns:rebuild` | Adds contacts from segments to campaigns. | Every 5 minutes | Nobody new enters a campaign through a segment. |
 | `mautic:campaigns:trigger` | Runs the actions of campaigns. | Every 5 minutes | Campaigns don't create deals or tasks and don't move deals. |
+| `mautic:reports:scheduler` | Sends [reports](/mautic-crm/docs/everyday-work/reports/) by email. | Every 5 minutes | Nobody gets a report by email. |
 
 If you don't connect a mailbox, you can leave out `mautomic:mailboxes:sync`.
 
@@ -32,10 +33,11 @@ Mautic.
 */5 * * * * php /path/to/mautic/bin/console mautomic:mailboxes:sync
 */5 * * * * php /path/to/mautic/bin/console mautomic:import
 
-# Mautic: segments and campaigns
+# Mautic: segments, campaigns and reports
 */5 * * * * php /path/to/mautic/bin/console mautic:segments:update
 */5 * * * * php /path/to/mautic/bin/console mautic:campaigns:rebuild
 */5 * * * * php /path/to/mautic/bin/console mautic:campaigns:trigger
+*/5 * * * * php /path/to/mautic/bin/console mautic:reports:scheduler
 ```
 
 The part `*/5 * * * *` means "every 5 minutes". Before you add the lines of Mautic, check that they aren't there yet.

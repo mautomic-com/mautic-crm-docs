@@ -41,6 +41,7 @@ export default defineConfig({
 						'everyday-work/tasks',
 						'everyday-work/inbox',
 						'everyday-work/dashboard-and-goals',
+						'everyday-work/reports',
 					],
 				},
 				{

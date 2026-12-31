@@ -17,7 +17,7 @@ where marketing keeps contacts, segments and campaigns, so nothing has to be cop
 - **Connect marketing with sales**: [campaigns](/mautic-crm/docs/marketing/campaigns/) create deals and tasks, and react when a deal
   moves.
 - **See results**: a [dashboard](/mautic-crm/docs/everyday-work/dashboard-and-goals/) with the forecast, goals and the sources of won
-  deals.
+  deals, and your own [reports](/mautic-crm/docs/everyday-work/reports/).
 - **Move in**: [import](/mautic-crm/docs/data/import-and-export/) from a CSV file or [from HubSpot](/mautic-crm/docs/data/hubspot/).
 
 ## Where to start

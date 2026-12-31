@@ -1,9 +1,9 @@
 ---
 title: Versions
-description: How versions of Mautomic CRM work, what is new in 1.0.14-beta and before, and what to do before and after you update to it.
+description: How versions of Mautomic CRM work, what is new in 1.0.15-beta and before, and what to do before and after you update to it.
 ---
 
-This documentation describes version **1.0.14-beta**, published on December 30, 2026. Here you find what it brings and what to prepare
+This documentation describes version **1.0.15-beta**, published on December 31, 2026. Here you find what it brings and what to prepare
 before the update.
 
 ## How versions work
@@ -13,6 +13,13 @@ before the update.
   [Installation and updates](/mautic-crm/docs/getting-started/installation/).
 - An update can change the tables in the database. To go back to an older version, you need a backup from before the update.
 - Versions 1.0.5 to 1.0.11 were never published. The version before 1.0.12-beta is 1.0.4-beta.
+
+## What is new in 1.0.15-beta
+
+- Deals in Mautic's [reports](/mautic-crm/docs/everyday-work/reports/): all deals, won and lost deals, and the moves of deals between
+  stages, with filters, sums, graphs, export and sending by email.
+
+The tables in the database don't change, and there is nothing to do after the update.
 
 ## What is new in 1.0.14-beta
 

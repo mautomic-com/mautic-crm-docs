@@ -149,6 +149,7 @@ If you may view only your own deals, you see only your own goal.
 
 ## Related pages
 
+- [Reports](/mautic-crm/docs/everyday-work/reports/)
 - [Pipelines and deals](/mautic-crm/docs/everyday-work/pipelines-and-deals/)
 - [Where deals come from](/mautic-crm/docs/marketing/deal-sources/)
 - [Import and export](/mautic-crm/docs/data/import-and-export/)
